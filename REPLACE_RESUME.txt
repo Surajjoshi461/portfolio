@@ -1,0 +1,1 @@
+IMPORTANT: Replace this placeholder with your actual resume PDF. Keep the filename as 'Suraj_Joshi_Resume.pdf' or update the path in src/components/Hero.jsx
